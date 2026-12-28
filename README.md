@@ -6,7 +6,7 @@ MetaTV позволяет создавать и настраивать ката�
 Версия: 3.13.29 
 Android: 8.0 и выше (32-bit / 64-bit), телефон + Android TV / Google TV.
 Язык: Русский 
-Пакет:  `com.aiometadata.tv` 
+Пакет:  `com.netwen.metatv` 
 
 Основные возможности
 
