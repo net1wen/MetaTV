@@ -9,7 +9,7 @@
     },
     {
       "id": "banner-1",
-      "active": true,
+      "active": false,
       "type": "banner",
       "title": "Технические работы",
       "message": "Завтра с 03:00 до 05:00 возможны перебои при загрузке"
